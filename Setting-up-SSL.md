@@ -126,6 +126,7 @@ from a newer JDK than JDK 8. If you are using `openssl`, pass the
 The container can't find the `davmail.p12` file. Be sure to put it in
 a volume in the correct spot. Example:
 
-`volumes:
-  - ./davmail:/etc/davmail`
+    volumes:
+      - ./davmail:/etc/davmail
+
 , where your current directory contains `./davmail/davmail.p12`.
