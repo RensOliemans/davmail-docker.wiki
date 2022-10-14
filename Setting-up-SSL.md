@@ -129,4 +129,6 @@ a volume in the correct spot. Example:
     volumes:
       - ./davmail:/etc/davmail
 
-, where your current directory contains `./davmail/davmail.p12`.
+, where your current directory contains
+`./davmail/davmail.p12`. Again, refer to the [Docker volume
+docs](https://docs.docker.com/storage/volumes/).
