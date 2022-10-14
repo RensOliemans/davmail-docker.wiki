@@ -37,7 +37,10 @@ packages might be named slightly differently in different package
 managers, but the concept is the same.
 
 If you are using `openssl` to convert an existing SSL certificate, be
-sure to pass the `-legacy` flag. 
+sure to pass the `-legacy` flag.
+
+Credits to the people who answered [this SO
+question](https://stackoverflow.com/questions/69749925/java-lang-illegalargumentexception-parsealgparameters-failed-objectidentifier).
 
 ## Setting environment variables
 
@@ -78,15 +81,15 @@ services:
       - DAVMAIL_SSL_KEYSTOREFILE=/etc/davmail/davmail.p12
       - DAVMAIL_SSL_KEYSTOREPASS=password
       - DAVMAIL_SSL_KEYPASS=password
-	  
+
     ports:
       - 1080:1080
       - 1143:1143
       - 1389:1389
       - 1110:1110
       - 1025:1025
-	volumes:
-	  - /path/to/local/davmail:/etc/davmail
+    volumes:
+      - /path/to/local/davmail:/etc/davmail
     restart: on-failure
 ```
 
@@ -96,8 +99,8 @@ is the `DAVMAIL_SSL_KEYSTOREFILE` variable. This is set to
 look there for the `davmail.p12` certificate. Take a look at the
 
     volumes:
-	  - /path/to/local/davmail:/etc/davmail
-	  
+      - /path/to/local/davmail:/etc/davmail
+
 setting in the `docker-compose.yaml`. Refer to the [Docker volume
 docs](https://docs.docker.com/storage/volumes/) if things aren't
 clear.
